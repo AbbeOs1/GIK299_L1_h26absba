@@ -22,7 +22,7 @@ class Program
             switch (menyVal)
             {
                 case "1":
-                    // 1. Läs in temperatur säkert med TryParse (ersätter din gamla double.Parse)
+                    // 1. Läs in temperatur säkert med TryParse
                     Console.Write("\nAnge utetemperatur i Celsius: ");
                     while (!double.TryParse(Console.ReadLine(), out temperatur))
                     {
@@ -43,7 +43,7 @@ class Program
                         enhetVal = Console.ReadLine();
                     }
                     
-                    // 3. Läs in vindhastighet säkert med TryParse (och kräv att talet inte är negativt)
+                    // 3. Läs in vindhastighet säkert med TryParse och kräv att talet inte är negativt)
                     Console.Write("\nAnge vindhastighet: ");
                     while (!double.TryParse(Console.ReadLine(), out vindhastighet) || vindhastighet < 0)
                     {
